@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/original-restored/profile-snake-3d.svg" alt="Shashwath-EP — original red 3D pixel snake and synchronized diagonal wave" width="960" />
+  <img src="assets/legacy-restored/profile-snake-3d.svg" alt="Shashwath-EP — TRON Legacy / Ares-inspired pixel snake and synchronized diagonal wave" width="960" />
 </p>
 
 # Hi, I'm Shashwath-EP
@@ -9,32 +9,32 @@ I enjoy learning through projects in **applied AI, machine learning, computer vi
 - Open to collaboration and learning new programming technologies.
 - Contact: [shashwath.ep@gmail.com](mailto:shashwath.ep@gmail.com)
 
-## Projects / 3D gallery
+## Projects / TRON Legacy · Ares 3D gallery
 
 <p align="center">Click any card to open its repository.</p>
 
 <p align="center">
-  <a href="https://github.com/Shashwath-EP/BMSA---Brain-Metastasis-Segmentation-and-Analysis"><img src="assets/original-restored/projects/project-01.svg" width="31%" alt="Brain MRI Segmentation" /></a>
-  <a href="https://github.com/Shashwath-EP/Vehicle-Number-Plate-Detection-System-by-Edge-Systems"><img src="assets/original-restored/projects/project-02.svg" width="31%" alt="Vehicle Plate Detection" /></a>
-  <a href="https://github.com/Shashwath-EP/Medipsych"><img src="assets/original-restored/projects/project-03.svg" width="31%" alt="MediPsych Expression classifier" /></a>
+  <a href="https://github.com/Shashwath-EP/BMSA---Brain-Metastasis-Segmentation-and-Analysis"><img src="assets/legacy-restored/projects/project-01.svg" width="31%" alt="Brain MRI Segmentation" /></a>
+  <a href="https://github.com/Shashwath-EP/Vehicle-Number-Plate-Detection-System-by-Edge-Systems"><img src="assets/legacy-restored/projects/project-02.svg" width="31%" alt="Vehicle Plate Detection" /></a>
+  <a href="https://github.com/Shashwath-EP/Medipsych"><img src="assets/legacy-restored/projects/project-03.svg" width="31%" alt="MediPsych Expression classifier" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Shashwath-EP/AIML_Amazon-Music_Clustering"><img src="assets/original-restored/projects/project-04.svg" width="31%" alt="Amazon Music Clustering" /></a>
-  <a href="https://github.com/Shashwath-EP/AIML_Comment-Toxicity"><img src="assets/original-restored/projects/project-05.svg" width="31%" alt="Comment Toxicity Detection" /></a>
-  <a href="https://github.com/Shashwath-EP/content_monetization_modeler"><img src="assets/original-restored/projects/project-06.svg" width="31%" alt="Content Revenue Modeler" /></a>
+  <a href="https://github.com/Shashwath-EP/AIML_Amazon-Music_Clustering"><img src="assets/legacy-restored/projects/project-04.svg" width="31%" alt="Amazon Music Clustering" /></a>
+  <a href="https://github.com/Shashwath-EP/AIML_Comment-Toxicity"><img src="assets/legacy-restored/projects/project-05.svg" width="31%" alt="Comment Toxicity Detection" /></a>
+  <a href="https://github.com/Shashwath-EP/content_monetization_modeler"><img src="assets/legacy-restored/projects/project-06.svg" width="31%" alt="Content Revenue Modeler" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Shashwath-EP/Taxi-Fare-Prediction"><img src="assets/original-restored/projects/project-07.svg" width="31%" alt="NYC Taxi Fare Prediction" /></a>
-  <a href="https://github.com/Shashwath-EP/Story_Generator"><img src="assets/original-restored/projects/project-08.svg" width="31%" alt="Story Generator" /></a>
-  <a href="https://github.com/Shashwath-EP/phonepe-transaction-insights"><img src="assets/original-restored/projects/project-09.svg" width="31%" alt="PhonePe Transaction Insights" /></a>
+  <a href="https://github.com/Shashwath-EP/Taxi-Fare-Prediction"><img src="assets/legacy-restored/projects/project-07.svg" width="31%" alt="NYC Taxi Fare Prediction" /></a>
+  <a href="https://github.com/Shashwath-EP/Story_Generator"><img src="assets/legacy-restored/projects/project-08.svg" width="31%" alt="Story Generator" /></a>
+  <a href="https://github.com/Shashwath-EP/phonepe-transaction-insights"><img src="assets/legacy-restored/projects/project-09.svg" width="31%" alt="PhonePe Transaction Insights" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Shashwath-EP/Luxury_Housing_Market_Analysis"><img src="assets/original-restored/projects/project-10.svg" width="31%" alt="Luxury Housing Market Analysis" /></a>
-  <a href="https://github.com/Shashwath-EP/Basic-Virtual-Piano"><img src="assets/original-restored/projects/project-11.svg" width="31%" alt="Basic Virtual Piano" /></a>
-  <a href="https://github.com/Shashwath-EP/Auto-Spectra-AR"><img src="assets/original-restored/projects/project-12.svg" width="31%" alt="AutoSpectra AR" /></a>
+  <a href="https://github.com/Shashwath-EP/Luxury_Housing_Market_Analysis"><img src="assets/legacy-restored/projects/project-10.svg" width="31%" alt="Luxury Housing Market Analysis" /></a>
+  <a href="https://github.com/Shashwath-EP/Basic-Virtual-Piano"><img src="assets/legacy-restored/projects/project-11.svg" width="31%" alt="Basic Virtual Piano" /></a>
+  <a href="https://github.com/Shashwath-EP/Auto-Spectra-AR"><img src="assets/legacy-restored/projects/project-12.svg" width="31%" alt="AutoSpectra AR" /></a>
 </p>
 
 ## Project details
@@ -43,7 +43,7 @@ A curated index of the repositories on this account, grouped by subject. Descrip
 
 ### COMPUTER VISION
 
-<img src="assets/original-restored/vision-3d.svg" alt="COMPUTER VISION animated section banner" width="960" />
+<img src="assets/legacy-restored/vision-3d.svg" alt="COMPUTER VISION animated section banner" width="960" />
 
 | Project | Focus | Tools & approaches |
 | --- | --- | --- |
@@ -53,7 +53,7 @@ A curated index of the repositories on this account, grouped by subject. Descrip
 
 ### MACHINE LEARNING + NLP
 
-<img src="assets/original-restored/ml-3d.svg" alt="MACHINE LEARNING + NLP animated section banner" width="960" />
+<img src="assets/legacy-restored/ml-3d.svg" alt="MACHINE LEARNING + NLP animated section banner" width="960" />
 
 | Project | Focus | Tools & approaches |
 | --- | --- | --- |
@@ -65,7 +65,7 @@ A curated index of the repositories on this account, grouped by subject. Descrip
 
 ### DATA ANALYTICS
 
-<img src="assets/original-restored/data-3d.svg" alt="DATA ANALYTICS animated section banner" width="960" />
+<img src="assets/legacy-restored/data-3d.svg" alt="DATA ANALYTICS animated section banner" width="960" />
 
 | Project | Focus | Tools & approaches |
 | --- | --- | --- |
@@ -74,7 +74,7 @@ A curated index of the repositories on this account, grouped by subject. Descrip
 
 ### SOFTWARE EXPERIMENTS
 
-<img src="assets/original-restored/experiments-3d.svg" alt="SOFTWARE EXPERIMENTS animated section banner" width="960" />
+<img src="assets/legacy-restored/experiments-3d.svg" alt="SOFTWARE EXPERIMENTS animated section banner" width="960" />
 
 | Project | Focus | Tools & approaches |
 | --- | --- | --- |
