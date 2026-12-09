@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-snake-3d.svg" alt="Shashwath-EP — TRON Legacy / Ares-inspired pixel snake and synchronized diagonal wave" width="960" />
+  <img src="assets/ares-v3/hero.svg" alt="Shashwath-EP — ARES interface — cyan grid, red 3D pixel snake and diagonal wave" width="960" />
 </p>
 
 # Hi, I'm Shashwath-EP
@@ -9,7 +9,7 @@ I enjoy learning through projects in **applied AI, machine learning, computer vi
 - Open to collaboration and learning new programming technologies.
 - Contact: [shashwath.ep@gmail.com](mailto:shashwath.ep@gmail.com)
 
-## Projects / TRON Legacy · Ares 3D gallery
+## Project archive / ARES network
 
 <p align="center">Click any card to open its repository.</p>
 
