@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="assets/profile-snake-3d.svg" alt="Shashwath E P — original ME pixel snake and diagonal wave" width="960" />
+  <img src="assets/profile-snake-3d.svg" alt="Shashwath-EP — TRON pixel snake and synchronized diagonal wave" width="960" />
 </p>
 
-# Hi, I'm Shashwath E P
+# Hi, I'm Shashwath-EP
 
 I enjoy learning through projects in **applied AI, machine learning, computer vision, NLP and data analytics**. My repositories explore model training, evaluation, data pipelines, interactive dashboards and software prototypes.
 
 - Open to collaboration and learning new programming technologies.
 - Contact: [shashwath.ep@gmail.com](mailto:shashwath.ep@gmail.com)
 
-## Projects / 3D gallery
+## Projects / TRON 3D gallery
 
 <p align="center">Click any card to open its repository.</p>
 
