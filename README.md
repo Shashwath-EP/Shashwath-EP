@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-snake-3d.svg" alt="Shashwath E P — animated 3D pixel snake and diagonal wave" width="960" />
+  <img src="assets/profile-snake-3d.svg" alt="Shashwath E P — original ME pixel snake and diagonal wave" width="960" />
 </p>
 
 # Hi, I'm Shashwath E P
@@ -9,7 +9,35 @@ I enjoy learning through projects in **applied AI, machine learning, computer vi
 - Open to collaboration and learning new programming technologies.
 - Contact: [shashwath.ep@gmail.com](mailto:shashwath.ep@gmail.com)
 
-## Project portfolio
+## Projects / 3D gallery
+
+<p align="center">Click any card to open its repository.</p>
+
+<p align="center">
+  <a href="https://github.com/Shashwath-EP/BMSA---Brain-Metastasis-Segmentation-and-Analysis"><img src="assets/projects/project-01.svg" width="31%" alt="Brain MRI Segmentation" /></a>
+  <a href="https://github.com/Shashwath-EP/Vehicle-Number-Plate-Detection-System-by-Edge-Systems"><img src="assets/projects/project-02.svg" width="31%" alt="Vehicle Plate Detection" /></a>
+  <a href="https://github.com/Shashwath-EP/Medipsych"><img src="assets/projects/project-03.svg" width="31%" alt="MediPsych Expression classifier" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Shashwath-EP/AIML_Amazon-Music_Clustering"><img src="assets/projects/project-04.svg" width="31%" alt="Amazon Music Clustering" /></a>
+  <a href="https://github.com/Shashwath-EP/AIML_Comment-Toxicity"><img src="assets/projects/project-05.svg" width="31%" alt="Comment Toxicity Detection" /></a>
+  <a href="https://github.com/Shashwath-EP/content_monetization_modeler"><img src="assets/projects/project-06.svg" width="31%" alt="Content Revenue Modeler" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Shashwath-EP/Taxi-Fare-Prediction"><img src="assets/projects/project-07.svg" width="31%" alt="NYC Taxi Fare Prediction" /></a>
+  <a href="https://github.com/Shashwath-EP/Story_Generator"><img src="assets/projects/project-08.svg" width="31%" alt="Story Generator" /></a>
+  <a href="https://github.com/Shashwath-EP/phonepe-transaction-insights"><img src="assets/projects/project-09.svg" width="31%" alt="PhonePe Transaction Insights" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Shashwath-EP/Luxury_Housing_Market_Analysis"><img src="assets/projects/project-10.svg" width="31%" alt="Luxury Housing Market Analysis" /></a>
+  <a href="https://github.com/Shashwath-EP/Basic-Virtual-Piano"><img src="assets/projects/project-11.svg" width="31%" alt="Basic Virtual Piano" /></a>
+  <a href="https://github.com/Shashwath-EP/Auto-Spectra-AR"><img src="assets/projects/project-12.svg" width="31%" alt="AutoSpectra AR" /></a>
+</p>
+
+## Project details
 
 A curated index of the repositories on this account, grouped by subject. Descriptions reflect repository documentation and available files; research prototypes are not independently validated production systems.
 
