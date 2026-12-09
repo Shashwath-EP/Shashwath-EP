@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/profile-snake-3d.svg" alt="Shashwath E P — animated 3D pixel snake and diagonal wave" width="960" />
+</p>
+
 - 👋 Hi, I’m @Shashwath-EP
 - 👀 I’m interested in learning to code
 - 🌱 I’m currently learning programming languages
