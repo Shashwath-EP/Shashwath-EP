@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/tron/header.svg" alt="Shashwath-EP — The Grid — TRON Blueprint Cyberpunk" width="960" />
+  <img src="assets/original-restored/profile-snake-3d.svg" alt="Shashwath-EP — original red 3D pixel snake and synchronized diagonal wave" width="960" />
 </p>
 
-# The Grid // Engineering the Future
+# Hi, I'm Shashwath-EP
 
 I enjoy learning through projects in **applied AI, machine learning, computer vision, NLP and data analytics**. My repositories explore model training, evaluation, data pipelines, interactive dashboards and software prototypes.
 
@@ -27,7 +27,7 @@ I enjoy learning through projects in **applied AI, machine learning, computer vi
 
 <p align="center">
   <a href="https://github.com/Shashwath-EP/Taxi-Fare-Prediction"><img src="assets/original-restored/projects/project-07.svg" width="31%" alt="NYC Taxi Fare Prediction" /></a>
-  <a href="https://github.com/Shashwath-EP/Story_Transmuter"><img src="assets/original-restored/projects/project-08.svg" width="31%" alt="Story Transmuter" /></a>
+  <a href="https://github.com/Shashwath-EP/Story_Generator"><img src="assets/original-restored/projects/project-08.svg" width="31%" alt="Story Generator" /></a>
   <a href="https://github.com/Shashwath-EP/phonepe-transaction-insights"><img src="assets/original-restored/projects/project-09.svg" width="31%" alt="PhonePe Transaction Insights" /></a>
 </p>
 
@@ -61,7 +61,7 @@ A curated index of the repositories on this account, grouped by subject. Descrip
 | [**Comment Toxicity Detection**](https://github.com/Shashwath-EP/AIML_Comment-Toxicity) | Multi-label comment moderation dashboard comparing Bi-LSTM, Bi-GRU and BERT-Tiny. | TensorFlow/Keras · NLP · Streamlit |
 | [**Content Monetization Modeler**](https://github.com/Shashwath-EP/content_monetization_modeler) | YouTube ad revenue regression pipeline with feature engineering and Streamlit predictions. | Pandas · scikit-learn · Lasso |
 | [**NYC Taxi Fare Prediction**](https://github.com/Shashwath-EP/Taxi-Fare-Prediction) | Fare regression using geographical and temporal features. | Random Forest · Pandas · Geopy |
-| [**Story Transmuter**](https://github.com/Shashwath-EP/Story_Transmuter) | Generative storytelling notebook using LangChain and Google generative AI. | Python · LangChain |
+| [**Story Generator**](https://github.com/Shashwath-EP/Story_Generator) | Generative storytelling notebook using LangChain and Google generative AI. | Python · LangChain |
 
 ### DATA ANALYTICS
 
@@ -87,11 +87,6 @@ A curated index of the repositories on this account, grouped by subject. Descrip
 | --- | --- |
 | [**Apartment Maintenance Intelligence System**](https://github.com/Shashwath-EP/Apartment-Maintenance-Intelligence-System) | Empty repository; implementation not yet available. |
 | [**Portfolio**](https://github.com/Shashwath-EP/Portfolio) | README-only repository; portfolio implementation not yet available. |
-
-### AI Evaluation Lab
-
-- [Job Skill Evaluator](https://github.com/Shashwath-EP/job-skill-evaluator) — skill-tag evaluation and annotation.
-- [AutoType Studio](https://github.com/Shashwath-EP/AutoType-Studio) — early-stage automation repository.
 
 ## Technology toolkit
 
